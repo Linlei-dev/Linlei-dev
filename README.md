@@ -4,7 +4,7 @@
 
 #### I'm Leolin, a full-time software testing engineer 👨‍💻 working since 2020🚀
   
-- 🔭 I’m currently working on [Narwal](https://cn.narwal.com/about-us)  
+- 🔭 I’m currently working on [UGREEN](https://www.ugreen.com/pages/about-ugreen?from=nav)  
 
 - 🚀 I use daily:  
 
