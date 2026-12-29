@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="120" viewBox="0 0 280 120" role="img"><title>Testcase Writer · Specs to XMind test cases</title>
+<rect x=".5" y=".5" width="279" height="119" rx="14" fill="#101b36" stroke="#2b3b63"/>
+<g fill="none" stroke="c0acff" stroke-linecap="round" stroke-width="2.2" stroke-linejoin="round">
+<path transform="translate(18 15)" d="M3 4h6v6H3zM15 14h6v6h-6zM6 10v7h9M15 5h7m-3.5 -3.5v7"/><path d="M245 30 256 19m-10 0h10v10" opacity=".85"/></g>
+<text x="18" y="71" fill="#f1f6ff" font-family="Arial, sans-serif" font-size="22" font-weight="bold">Testcase Writer</text>
+<text x="18" y="98" fill="#bbcce6" font-family="Arial, sans-serif" font-size="17">Specs to XMind test cases</text></svg>
