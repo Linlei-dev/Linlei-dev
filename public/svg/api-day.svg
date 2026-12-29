@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="120" viewBox="0 0 280 120" role="img"><title>Apifox Helper · Send requests to Apifox</title>
+<rect x=".5" y=".5" width="279" height="119" rx="14" fill="#f3f9ff" stroke="#bedbf4"/>
+<g fill="none" stroke="#1665b0" stroke-linecap="round" stroke-width="2.2" stroke-linejoin="round">
+<path transform="translate(18 15)" d="M7 5 1 12 7 19M17 5 23 12 17 19M14 2 10 22"/><path d="M245 30 256 19m-10 0h10v10" opacity=".85"/></g>
+<text x="18" y="71" fill="#132e4c" font-family="Arial, sans-serif" font-size="22" font-weight="bold">Apifox Helper</text>
+<text x="18" y="98" fill="#3b5371" font-family="Arial, sans-serif" font-size="17">Send requests to Apifox</text></svg>
