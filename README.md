@@ -1,121 +1,43 @@
-<link rel="stylesheet" type="text/css" href="./beautiful.css">
- 
-## <div align="left">Hi There! <img src="https://github.com/Linlei-dev/Linlei-dev/blob/main/public/gif/wave.gif" width="30"></div>  
+<img src="public/svg/shenzhen.svg" alt="Hi, I’m Leolin — Software Testing Engineer in Shenzhen, China" width="100%">
 
-#### I'm Leolin, a full-time software testing engineer 👨‍💻 working since 2020🚀
-  
-- 🔭 I’m currently working on [UGREEN](https://www.ugreen.com/pages/about-ugreen?from=nav)  
+<p align="center">
+  <a href="https://leolin66.top/"><img src="https://img.shields.io/badge/Leo%27s_Blog-2463ce?style=for-the-badge&amp;logo=notion&amp;logoColor=white" alt="Leo’s Blog"></a>
+  <a href="mailto:6leolin6@gmail.com"><img src="https://img.shields.io/badge/Gmail-cc4249?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
+  <a href="https://github.com/Linlei-dev"><img src="https://img.shields.io/badge/Linlei--dev-202940?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Linlei-dev"></a>
+  <a href="https://www.facebook.com/share/aenvYgmRyzSwKRJD/?mibextid=LQQJ4d"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" alt="Facebook"></a>
+  <img src="https://komarev.com/ghpvc/?username=Linlei-dev&amp;color=blueviolet&amp;style=for-the-badge&amp;base=500" alt="Profile views">
+</p>
 
-- 🚀 I use daily:  
+<h2><img src="public/gif/wave.gif" alt="Waving hand" width="29"> A little about me</h2>
 
-  ![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=Python)
-  ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=Jira&logoColor=white)
-  ![Confluence Badge](https://img.shields.io/badge/confluence-%23172B4D?style=flat-square&logo=confluence)
-  ![Pytest Badge](https://img.shields.io/badge/Pytest-%230A9EDC?style=flat-square&logo=pytest&logoColor=white&logoSize=auto)
-  ![Pycharm Badge](https://img.shields.io/badge/Pycharm-%23000000?style=flat-square&logo=pycharm)
-  ![DBeaver Badge](https://img.shields.io/badge/DBeaver-%23382923?style=flat-square&logo=dbeaver)
-  ![Nginx](https://img.shields.io/badge/-Nginx-F6C915?style=flat-square&logo=nginx&logoColor=029137)
-  ![postman Badge](https://img.shields.io/badge/Postman-%23FF6C37?logo=postman&labelColor=white)
-  ![HttpRunner Badge](https://img.shields.io/badge/HttpRunner-%23009020?style=flat-square&logo=htop)
-  ![Selenium Badge](https://img.shields.io/badge/Selenium-%2343B02A?style=flat-square&logo=selenium&logoColor=white&logoSize=auto&color=%2343B02A)
-  ![Jenkins](https://img.shields.io/badge/-Jenkins-F6C915?style=flat-square&logo=jenkins&logoColor=F16061)
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript)
-  ![Java](https://img.shields.io/badge/-java-E34A86?style=flat-square&logo=java)
-  ![MongoDB](https://img.shields.io/badge/-MongoDB-black?style=flat-square&logo=mongodb)
-  ![Redis](https://img.shields.io/badge/-Redis-black?style=flat-square&logo=Redis)
-  ![MySQL](https://img.shields.io/badge/-MySQL-black?style=flat-square&logo=mysql)
-  ![Docker](https://img.shields.io/badge/-Docker-black?style=flat-square&logo=docker)
-  ![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
-  ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github)
-  ![GitLab](https://img.shields.io/badge/-GitLab-FCA121?style=flat-square&logo=gitlab)
-  ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-  ![Jmeter Badge](https://img.shields.io/badge/Jmeter-%23D22128?style=flat-square&logo=apachejmeter)
+<p>🔭 &nbsp; I’m a software testing engineer at <a href="https://www.ugreen.com/"><strong>UGREEN</strong></a>. I’ve been testing software since 2020.</p>
+<p>💬 &nbsp; Ask me about API testing, Python automation or building Chrome extensions.</p>
+<p>🎙️ &nbsp; Off the clock, I sing. I took second place in my company’s singing competition!</p>
 
+<p align="center">
+  <a href="https://github.com/Linlei-dev?tab=repositories"><img src="https://github-readme-stats-five-zeta-46.vercel.app/api?username=Linlei-dev&amp;bg_color=101b36&amp;border_color=2b3b63&amp;title_color=83d8ff&amp;icon_color=5be5cb&amp;text_color=e2ebff&amp;border_radius=14&amp;count_private=true&amp;show_icons=true&amp;card_width=440&amp;rank_icon=github&amp;custom_title=GitHub%20Stats" alt="GitHub stats" width="52%"></a> <a href="https://github.com/Linlei-dev?tab=repositories"><img src="https://github-readme-stats-five-zeta-46.vercel.app/api/top-langs/?username=Linlei-dev&amp;bg_color=101b36&amp;border_color=2b3b63&amp;title_color=83d8ff&amp;icon_color=5be5cb&amp;text_color=e2ebff&amp;border_radius=14&amp;layout=compact&amp;card_width=330&amp;custom_title=Most%20Used%20Languages" alt="Most used languages" width="46%"></a>
+</p>
 
-- ❓ Ask me about anything related to software testing and related technologies  
+<h2>🧰 My toolkit</h2>
 
-- ⚡ Fun fact: I participated in the company's singing competition and won the second place🎙️  
+<p align="center">
+  <img src="https://img.shields.io/badge/Pytest-1268ac?style=flat-square&amp;logo=pytest&amp;logoColor=white" alt="Pytest">
+  <img src="https://img.shields.io/badge/Apifox-ec4268?style=flat-square&amp;logo=apifox&amp;logoColor=white" alt="Apifox">
+  <img src="https://img.shields.io/badge/JMeter-bd2548?style=flat-square&amp;logo=apachejmeter&amp;logoColor=white" alt="JMeter">
+  <img src="https://img.shields.io/badge/HttpRunner-12855f?style=flat-square&amp;logo=htop&amp;logoColor=white" alt="HttpRunner">
+  <img src="https://img.shields.io/badge/Jira-2563eb?style=flat-square&amp;logo=jira&amp;logoColor=white" alt="Jira">
+  <img src="https://img.shields.io/badge/Confluence-273b6a?style=flat-square&amp;logo=confluence&amp;logoColor=white" alt="Confluence">
+  <img src="https://img.shields.io/badge/DBeaver-674534?style=flat-square&amp;logo=dbeaver&amp;logoColor=white" alt="DBeaver">
+  <br><br>
+  <img src="https://skillicons.dev/icons?i=py,java,js,html,css,vue,selenium,postman,jenkins,vscode,pycharm,git&amp;perline=12" alt="Python, Java, JavaScript, HTML, CSS, Vue, Selenium, Postman, Jenkins, VS Code, PyCharm, Git" width="610">
+  <br>
+  <img src="https://skillicons.dev/icons?i=mysql,redis,mongodb,kafka,nginx,docker,kubernetes,linux,github,gitlab,vercel,bash&amp;perline=12" alt="MySQL, Redis, MongoDB, Kafka, Nginx, Docker, Kubernetes, Linux, GitHub, GitLab, Vercel, Bash" width="610">
+</p>
 
+<h2>🛠️ Tools I’ve built</h2>
 
-## Welcome, You are my [![](https://komarev.com/ghpvc/?username=Linlei-dev&color=blueviolet&style=for-the-badge&base=500)](https://leolin66.top/) visitor, Thank You!🎉🎉
+<p align="center">
+  <a href="https://github.com/Linlei-dev/Env_Guard"><img src="public/svg/env.svg" alt="Env Guard — Spot production at a glance" width="32%"></a> <a href="https://github.com/Linlei-dev/apifox-helper"><img src="public/svg/api.svg" alt="Apifox Helper — Send requests to Apifox" width="32%"></a> <a href="https://github.com/Linlei-dev/leos_skills/tree/main/Testcase-Writer-XMind4MS#readme"><img src="public/svg/cases.svg" alt="Testcase Writer — Specs to XMind test cases" width="32%"></a>
+</p>
 
-<!-- [![Top Langs](https://github-readme-stats-five-zeta-46.vercel.app/api/top-langs/?username=Linlei-dev&theme=flag-india)](https://github.com/Linlei-dev/github-readme-stats) -->
-
-[<span><img src="https://github-readme-stats-five-zeta-46.vercel.app/api/top-langs/?username=Linlei-dev&layout=compact" height=145/></span><span><img src="https://github-readme-stats-five-zeta-46.vercel.app/api?username=Linlei-dev&count_private=true&show_icons=true" height=145/></span>](https://leolin66.top/)
-
-<!--
-<table border="0">
-<tr>
-<td valign="top">
-<img src="https://github-readme-stats-five-zeta-46.vercel.app/api/top-langs/?username=Linlei-dev&layout=compact" alt="Top Langs" height="160" />
-</td>
-<td valign="top">
-<img src="https://github-readme-stats-five-zeta-46.vercel.app/api?username=Linlei-dev&show_icons=true" alt="Linlei-dev's GitHub stats" height="160" />
-</td>
-</tr>
-</table>
--->
-
-<!--
-![Top Langs](https://github-readme-stats-five-zeta-46.vercel.app/api/top-langs/?username=Linlei-dev&layout=compact)
-![Linlei-dev's GitHub stats](https://github-readme-stats-five-zeta-46.vercel.app/api?username=Linlei-dev&show_icons=true)
--->
-
-
-## My Skill Set  
-<table><tr><td valign="top" width="25%">
-
-### Tools  
-<div align="left">  
-<a href="https://www.postman.com/" target="_blank"><img style="margin: 10px" src="https://github.com/Linlei-dev/Linlei-dev/blob/main/public/svg/postman.svg" alt="Postman" height="50" /></a>   
-<a href="https://code.visualstudio.com/" target="_blank"><img style="margin: 10px" src="https://github.com/Linlei-dev/Linlei-dev/blob/main/public/svg/visual-studio-code-1.svg" alt="VScode" height="50" /></a>  
-<a href="https://www.jetbrains.com/pycharm/" target="_blank"><img style="margin: 10px" src="https://github.com/Linlei-dev/Linlei-dev/blob/main/public/svg/pycharm.svg" alt="Pycharm" height="50" /></a>  
-</div>
-
-</td><td valign="top" width="25%">
-
-### Frontend  
-<div align="left">  
-<a href="https://www.w3schools.com/css/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" /></a>  
-<a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" /></a>  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-<a href="https://vuejs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/vuejs-original-wordmark.svg" alt="Vue.js" height="50" /></a>  
-</div>
-
-</td><td valign="top" width="25%">
-
-
-
-### Backend  
-<div align="left">  
-<a href="https://www.mongodb.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" alt="MongoDB" height="50" /></a>  
-<a href="https://www.nginx.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nginx-original.svg" alt="Nginx" height="50" /></a>  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>
-<a href="https://www.mysql.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="50" /></a>  
-<a href="https://redis.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/redis-original-wordmark.svg" alt="Redis" height="50" /></a>  
-<a href="https://www.java.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/java-original-wordmark.svg" alt="Java" height="50" /></a>  
-</div>
-
-</td><td valign="top" width="25%">
-
-
-
-
-### DevOps  
-<div align="left">  
-<a href="https://kubernetes.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/kubernetes-icon.svg" alt="Kubernetes" height="50" /></a>  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>
-<a href="https://www.docker.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="50" /></a>  
-<a href="https://kafka.apache.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/apache_kafka-icon.svg" alt="Kafka" height="50" /></a>  
-<a href="https://about.gitlab.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gitlab.svg" alt="GitLab" height="50" /></a>  
-<a href="https://www.nginx.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nginx-original.svg" alt="Nginx" height="50" /></a>  
-</div>
-</td></tr></table>  
-
-## Connect with me  
-[![Gmail Badge](https://img.shields.io/badge/-Gmail-c14438?style=for-the-badge&logo=Gmail&logoColor=white&link=mailto:6leolin6@gmail.com)](mailto:6leolin6@gmail.com)
-[![Github Badge](https://img.shields.io/badge/-@stone3-181717?style=for-the-badge&logo=GitHub&logoColor=white)](https://github.com/Linlei-dev)
-[![Facebook Badge](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/aenvYgmRyzSwKRJD/?mibextid=LQQJ4d)
-[![Notion Badge](https://img.shields.io/badge/Leo's_Blog-000000?style=for-the-badge&logo=notion&logoColor=white)](https://leolin66.top)
-[![Wechat Badge](https://img.shields.io/badge/WeChat-07C160?style=for-the-badge&logo=wechat&logoColor=white)](https://github.com/Linlei-dev/Linlei-dev/blob/main/public/img/MyWechatQRCode.JPG)
+<p align="center"><a href="https://leolin66.top/article/env_guard">The story behind Env Guard</a> &nbsp; · &nbsp; <a href="https://leolin66.top/article/jmeter_notes">JMeter notes</a> &nbsp; · &nbsp; <a href="https://leolin66.top/article/httprunner_introduce">HttpRunner in practice</a></p>
